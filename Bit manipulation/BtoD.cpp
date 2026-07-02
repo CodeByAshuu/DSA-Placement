@@ -16,11 +16,6 @@ int main(){
         i++;
     }
 
-    while(n > 0){
-        int rem = n%10;
-        decimal +=
-    }
-
     cout << "Binary of " << binary << " is " << decimal;
     return 0;
 }
