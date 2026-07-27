@@ -2,12 +2,15 @@
 #include <iostream>
 using namespace std;
 
+
+
 int main(){
+    // ordered set
     set<int> s;
     s.insert(20);
     s.insert(10);
     s.insert(20);
-    cout << "size: " << s.size() << endl;
+    cout << "size: " << s.size() << endl;   // 2
     s.erase(10);
     cout << "size: " << s.size() << endl;
     s.clear();
