@@ -1,8 +1,19 @@
+/*                                  - - - ORDERED SET
+
+- unique elements
+- no duplicates
+- is in order
+- uses balanced binary tree
+- 0(log n) worst case 
+
+
+
+*/
+
+
 #include <set>
 #include <iostream>
 using namespace std;
-
-
 
 int main(){
     // ordered set
